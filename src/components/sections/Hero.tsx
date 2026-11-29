@@ -223,14 +223,14 @@ export function Hero() {
         <div className="absolute inset-x-0 bottom-0 z-10 flex justify-center">
           <div
             data-hero-portrait
-            className="pointer-events-auto relative aspect-[842/1052] h-[70svh] max-w-full md:h-[74svh]"
+            className="pointer-events-auto relative aspect-[1310/2231] h-[58svh] max-w-full md:h-[84svh]"
           >
             <div
               data-hero-depth
               className="absolute inset-0"
               style={{
-                maskImage: 'linear-gradient(to bottom, #000 60%, transparent 97%)',
-                WebkitMaskImage: 'linear-gradient(to bottom, #000 60%, transparent 97%)',
+                maskImage: 'linear-gradient(to bottom, #000 72%, transparent 99%)',
+                WebkitMaskImage: 'linear-gradient(to bottom, #000 72%, transparent 99%)',
               }}
             >
               <Image
